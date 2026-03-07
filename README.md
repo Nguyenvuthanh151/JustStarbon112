@@ -6,6 +6,7 @@ AI & Robotics Software Engineer
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c9149ce9-6031-47d6-a055-bb6a71300426" />
 Tool & tech
 
+
 Fun Fact :
 
 - Strategy Gaming : my pro game
