@@ -1,7 +1,10 @@
-## Hi there 👋
-I'm Bon 
-<img width="534" height="534" alt="image" src="https://github.com/user-attachments/assets/21ea5b8a-cc58-430d-b1c8-73fe9204c7de" />
+## About Me
+Hey everyone, I'm Bon
+
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/21ea5b8a-cc58-430d-b1c8-73fe9204c7de" />
 AI & Robotics Software Engineer
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c9149ce9-6031-47d6-a055-bb6a71300426" />
+
 <!--
 **JustStarbon112/JustStarbon112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
