@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm Bon, a AI & Robotics Software Engineer
 <!--
 **JustStarbon112/JustStarbon112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
