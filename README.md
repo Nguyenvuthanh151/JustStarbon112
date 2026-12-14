@@ -1,5 +1,5 @@
 ## About Me
-Hey everyone, I'm Bon
+Hey everyone, I'm Thanh
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/21ea5b8a-cc58-430d-b1c8-73fe9204c7de" />
 AI & Robotics Software Engineer
